@@ -16,6 +16,6 @@ is built: Galileo critic models and NexCloud training. [physionlabs.ai](https://
 | Repository | |
 |---|---|
 | [nextron-python](https://github.com/Physion-Labs/nextron-python) | Python SDK and CLI for NexCloud: fine-tune open models with one request (`pip install nextron-cloud`) |
-| [nextron-cookbook](https://github.com/Physion-Labs/nextron-cookbook) | Reinforcement learning loops and recipes on NexCloud's Serverless RL |
+| [nexcloud-cookbook](https://github.com/Physion-Labs/nexcloud-cookbook) | Reinforcement learning loops and recipes on NexCloud's Serverless RL |
 
 Console: [nexcloud.physionlabs.ai](https://nexcloud.physionlabs.ai)
